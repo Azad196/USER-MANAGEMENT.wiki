@@ -18,7 +18,7 @@ Ans : The user is created with the below statement, however by default it is cre
 Ans :  NO
 <img width="837" height="502" alt="image" src="https://github.com/user-attachments/assets/64c4afde-a24a-4e1d-87e2-163972416182" />
 
-##5. How to resolve this, which means how to connect to that user?
+## 5. How to resolve this, which means how to connect to that user?
 
 Ans : For that, we must give "create session" access to that user.
 
