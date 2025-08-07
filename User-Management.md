@@ -1,8 +1,10 @@
 1. How to check number of users present in the database?
+
 Ans : 
 <img width="466" height="127" alt="image" src="https://github.com/user-attachments/assets/871b7786-2463-4f54-9504-9c3f860ed0c3" />
 
 2. How to check username present with the status?
+
 Ans : 
 <img width="696" height="323" alt="image" src="https://github.com/user-attachments/assets/1492dda6-fff5-4bc8-a4e7-c9da96a7e536" />
 
