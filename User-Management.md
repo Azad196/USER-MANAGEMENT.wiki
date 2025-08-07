@@ -58,6 +58,7 @@ For Pradip user
 Ans : Without having quota set, the users no longer able to insert any data into the table.
 
 For user Pradip, quota is already set while creating the user.
+
 For user azad, it wasn't set initially, so we must set the quota.
 
 <img width="437" height="203" alt="image" src="https://github.com/user-attachments/assets/36c54d65-bab9-46fe-b3fb-9612041eef70" />
